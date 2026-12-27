@@ -16,18 +16,19 @@
     </div>
 
     <div class="card">
-      <input type="text" placeholder="Description (e.g. Dinner)">
-      <input type="number" placeholder="Amount (₹)">
-      <input type="text" placeholder="Paid by">
-      <input type="date">
-      <button>+ Add Expense</button>
+      <input id="desc" type="text" placeholder="Description (e.g. Dinner)">
+      <input id="amount" type="number" placeholder="Amount (₹)">
+      <input id="paidBy" type="text" placeholder="Paid by">
+      <input id="date" type="date">
+      <button id="addBtn">+ Add Expense</button>
     </div>
 
     <div class="card">
       <h3>Recent expenses</h3>
-      <div class="row"><span>Dinner</span><b>₹900</b></div>
-      <div class="row"><span> Groceries</span><b>₹450</b></div>
+      <div id="list"></div>
     </div>
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
